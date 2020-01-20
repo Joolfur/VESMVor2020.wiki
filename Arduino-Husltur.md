@@ -10,4 +10,5 @@
 - Gera festingar fyrir tölvuna.
 
 **Mynd af mælingum**
-![Mynd af mælingum](https://github.com/Joolfur/VESMVor2020/blob/master/Annotation%202020-01-20%20152330.png)
+![Mælingar](https://github.com/Joolfur/VESMVor2020/blob/master/Annotation%202020-01-20%20153902.png)
+![mælingar](https://github.com/Joolfur/VESMVor2020/blob/master/Annotation%202020-01-20%20154019.png)
